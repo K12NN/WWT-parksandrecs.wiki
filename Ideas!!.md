@@ -16,7 +16,8 @@ Crowdsourced features
 Dream Mobile app features... 
 -Ability to check-in 
 -Ability to check-in alert others around you 
--Incorporate programs 
+-Incorporate Programs 
+
 
 
 
